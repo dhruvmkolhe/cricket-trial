@@ -1,0 +1,6 @@
+{
+  "name": "Wicket & Willow 3D Cricket",
+  "description": "Browser-based 3D cricket game with realistic ball physics, swing and spin bowling, batting timing, dynamic stadiums, and 2D Canvas fallback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
